@@ -1,0 +1,20 @@
+{
+  "name": { "message": "Account Tabs for Claude" },
+  "description": { "message": "Stay signed in to several Claude accounts and open the same page in another one with one click. Independent, not made by Anthropic." },
+  "nextAccount": { "message": "Open this Claude page in the next account" },
+  "openAs": { "message": "Open this page as" },
+  "manage": { "message": "Add or sign in" },
+  "intro": { "message": "Each account gets its own colour and stays signed in. Set it up once, then switch with one click." },
+  "add": { "message": "Add account" },
+  "address": { "message": "Email address of the Claude account" },
+  "mailbox": { "message": "Address of your webmail (optional)" },
+  "signIn": { "message": "Copy address and open Claude" },
+  "signInHint": { "message": "Paste the address and let Claude send you the email." },
+  "mail": { "message": "Open mailbox" },
+  "mailHint": { "message": "Open the email from Claude in a tab of the same colour and click its link." },
+  "linkHint": { "message": "Copy the link in the email from Claude and paste it into the address bar of the tab that just opened." },
+  "done": { "message": "Done. From now on use the button in the toolbar." },
+  "remove": { "message": "Remove account" },
+  "removeQuestion": { "message": "Remove this account and sign it out in Firefox?" },
+  "shortcut": { "message": "Alt+Shift+A opens the current Claude page in the next account." }
+}

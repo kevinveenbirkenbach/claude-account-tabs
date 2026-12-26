@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Account Tabs for Claude</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="setup.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1 data-text="name"></h1>
+      <p data-text="intro"></p>
+      <form id="add">
+        <h2 data-text="add"></h2>
+        <label>
+          <span data-text="address"></span>
+          <input name="address" type="email" autocomplete="off" required>
+        </label>
+        <label>
+          <span data-text="mailbox"></span>
+          <input name="mailbox" type="url" pattern="https://.+" placeholder="https://" autocomplete="off">
+        </label>
+        <button type="submit" data-text="add"></button>
+      </form>
+      <section id="accounts" aria-live="polite"></section>
+      <p data-text="shortcut"></p>
+    </main>
+    <template id="account">
+      <article>
+        <h2></h2>
+        <ol>
+          <li>
+            <button type="button" data-step="signIn" data-text="signIn"></button>
+            <span data-text="signInHint"></span>
+          </li>
+          <li>
+            <button type="button" data-step="mail" data-text="mail"></button>
+            <span data-hint></span>
+          </li>
+          <li data-text="done"></li>
+        </ol>
+        <button type="button" data-step="remove" data-text="remove"></button>
+      </article>
+    </template>
+  </body>
+</html>

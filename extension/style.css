@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light dark;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.popup {
+  width: 20rem;
+  padding: 0.75rem;
+  box-sizing: border-box;
+}
+
+.popup h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.popup ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input {
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid GrayText;
+  border-radius: 0.5rem;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid Highlight;
+  outline-offset: 2px;
+}
+
+.popup button {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.account,
+article {
+  border-inline-start: 0.5rem solid var(--account);
+}
+
+.account {
+  text-align: start;
+}
+
+.account[aria-current] {
+  font-weight: bold;
+}
+
+.account[aria-current]::after {
+  content: " ✓";
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+label span,
+input {
+  display: block;
+  width: 100%;
+}
+
+article {
+  margin: 1.5rem 0;
+  padding: 0.25rem 1rem 1rem;
+}
+
+article h2 {
+  overflow-wrap: anywhere;
+}
+
+li {
+  margin-bottom: 0.75rem;
+}
+
+li span {
+  display: block;
+}

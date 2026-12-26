@@ -1,0 +1,20 @@
+{
+  "name": { "message": "Account Tabs for Claude" },
+  "description": { "message": "In mehreren Claude-Konten angemeldet bleiben und dieselbe Seite mit einem Klick im anderen Konto öffnen. Unabhängig, nicht von Anthropic." },
+  "nextAccount": { "message": "Diese Claude-Seite im nächsten Konto öffnen" },
+  "openAs": { "message": "Diese Seite öffnen als" },
+  "manage": { "message": "Hinzufügen oder anmelden" },
+  "intro": { "message": "Jedes Konto bekommt eine eigene Farbe und bleibt angemeldet. Einmal einrichten, danach mit einem Klick wechseln." },
+  "add": { "message": "Konto hinzufügen" },
+  "address": { "message": "E-Mail-Adresse des Claude-Kontos" },
+  "mailbox": { "message": "Adresse deines Webmail-Postfachs (freiwillig)" },
+  "signIn": { "message": "Adresse kopieren und Claude öffnen" },
+  "signInHint": { "message": "Adresse einfügen und dir von Claude die E-Mail schicken lassen." },
+  "mail": { "message": "Postfach öffnen" },
+  "mailHint": { "message": "Die E-Mail von Claude in einem Tab derselben Farbe öffnen und auf den Link darin klicken." },
+  "linkHint": { "message": "Den Link aus der E-Mail von Claude kopieren und in die Adresszeile des eben geöffneten Tabs einfügen." },
+  "done": { "message": "Fertig. Ab jetzt genügt der Knopf in der Symbolleiste." },
+  "remove": { "message": "Konto entfernen" },
+  "removeQuestion": { "message": "Dieses Konto entfernen und in Firefox abmelden?" },
+  "shortcut": { "message": "Alt+Umschalt+A öffnet die aktuelle Claude-Seite im nächsten Konto." }
+}

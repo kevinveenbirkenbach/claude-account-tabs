@@ -1,0 +1,15 @@
+{
+  "name": "claude-account-tabs",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/accounts.test.mjs",
+    "test:firefox": "node --test tests/firefox.test.mjs",
+    "lint": "web-ext lint --source-dir extension --warnings-as-errors",
+    "build": "web-ext build --source-dir extension --artifacts-dir dist --overwrite-dest"
+  },
+  "devDependencies": {
+    "web-ext": "10.10.0"
+  }
+}

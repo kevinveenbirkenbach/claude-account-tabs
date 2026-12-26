@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "author": "Kevin Veen-Birkenbach",
+  "homepage_url": "https://github.com/kevinveenbirkenbach/claude-account-tabs",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "claude-account-tabs@veen.world",
+      "strict_min_version": "153.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "incognito": "not_allowed",
+  "permissions": ["activeTab", "contextualIdentities", "cookies", "storage"],
+  "icons": { "48": "icon.svg", "96": "icon.svg" },
+  "action": {
+    "default_title": "__MSG_name__",
+    "default_icon": "icon.svg",
+    "default_popup": "popup.html",
+    "default_area": "navbar"
+  },
+  "options_ui": { "page": "setup.html", "open_in_tab": true },
+  "background": { "scripts": ["background.js"], "type": "module" },
+  "commands": {
+    "next-account": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "__MSG_nextAccount__"
+    }
+  }
+}
